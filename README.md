@@ -10,7 +10,7 @@ A não ser que seja dito o contrário, todos os conteúdos compartilhados aqui e
 
 Se quiser citar este site como um todo em um trabalho acadêmico, você pode usar o seguinte formato:
 
-> Vital, Marcos Vinícius Carneiro. **Repositório BioGames**. 2025. Disponível em [https://marcosvital.github.io/biogames/]([https://marcosvital.github.io/Curso-REA/](https://marcosvital.github.io/biogames/), DOI: _em breve DOI aqui_.
+> Vital, Marcos Vinícius Carneiro. **Repositório BioGames**. 2025. Disponível em [https://marcosvital.github.io/biogames/](https://marcosvital.github.io/biogames/), DOI: _em breve DOI aqui_.
 
 Alternativamente, você pode citar cada jogo de forma individual, com o formato:
 
